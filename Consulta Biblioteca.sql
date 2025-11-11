@@ -1,0 +1,3 @@
+SELECT*FROM Usuarios;
+SELECT*FROM Libros;
+SELECT*FROM Prestamos;
